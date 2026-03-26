@@ -1,0 +1,48 @@
+/* CSS Part 5 */
+/* #Container {
+ height: 400px;
+ width: 400px;
+ border: 2px solid blue;
+ display: flex;
+ flex-direction: row;
+ justify-content: space-evenly;
+ flex-wrap: wrap;
+ align-items: center;
+ border-radius: 10%;
+
+
+}
+#Container div {
+ height: 100px;
+ width: 100px;
+ background-color: grey;
+ border: 2px solid black;
+ font-size: 50px;
+ text-align: center;
+ border-radius: 15%;
+
+    
+} */
+ /* #Container {
+    height: 50px;
+    width: 900px;
+    border: 2px solid greenyellow;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    background-color: lightcoral;
+    
+
+     justify-content: flex-start;
+   align-content: center;
+
+ }
+ #Container div {
+    height: 50px;
+    width: 80px;
+  margin:5px;
+    font-size: 24px;
+    line-height: 50px;
+
+ }
+ */

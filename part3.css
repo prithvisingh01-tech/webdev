@@ -1,0 +1,44 @@
+/* Practice Question 1 */
+/* #OD{
+    height: 200px;
+    width: 70px;
+    border: 2px solid black;
+}
+#OD .ID{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;
+}
+#d1{
+    background-color: red;
+}
+#d2{
+    background-color: yellow;
+}
+#d3{
+    background-color: green;
+} */
+/* Assignment Questions */
+/* A1 */
+/* div{
+    height: 150px;
+    width: 300px;
+    border: 5px dotted black;
+    background-color: grey; 
+    margin: 20px 1em 40px 2em;
+    padding: 1em;
+} */
+/* A2 */
+/* div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+} */
+/* A3 */
+ul{
+    display: inline;
+}
